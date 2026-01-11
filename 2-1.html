@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>2-1-26 Tasks (1–50)</title>
+
+<!--<link id="favicon" rel="icon" href="icon1.png"> -->
+<link id="favicon" rel="icon" type="image/x-icon" href="Ellipse 80.ico">
+
+<style>
+body { font-family: Arial; padding: 20px; }
+section { border:1px solid #ccc; padding:10px; margin:10px 0; }
+.box { width:100px; height:50px; background:lightblue; margin:5px 0; }
+table, th, td { border:1px solid black; border-collapse:collapse; padding:5px; }
+nav a { margin-right:10px; cursor:pointer; }
+.active { color:red; font-weight:bold; }
+.flex { display:flex; gap:10px; }
+</style>
+</head>
+
+<body onload="task1(); task4(); task16(); task31Load(); task40(); task46();">
+
+<!-- TASK 1 -->
+ <h1></h1>
+<section>
+<h3>TASK 1: Welcome message on load</h3>
+<p id="welcome"></p>
+</section>
+
+<!-- TASK 2 -->
+ <h1></h1>
+<section>
+<h3>TASK 2: Change text color</h3>
+<p id="t2">Change my color</p>
+<button onclick="task2()">Red</button>
+</section>
+
+<!-- TASK 3 -->
+<section>
+<h3>TASK 3: Clear input field</h3>
+<input id="t3">
+<button onclick="task3()">Clear</button>
+</section>
+
+<!-- TASK 4 -->
+<section>
+<h3>TASK 4: Current year</h3>
+<p id="year"></p>
+</section>
+
+<!-- TASK 5 -->
+<section>
+<h3>TASK 5: Hide one paragraph</h3>
+<p>Paragraph 1</p>
+<p id="hideMe">Paragraph 2</p>
+<button onclick="task5()">Hide</button>
+</section>
+
+<!-- TASK 6 -->
+<section>
+<h3>TASK 6: Increase div width</h3>
+<div id="t6" class="box"></div>
+<button onclick="task6()">Increase</button>
+</section>
+
+<!-- TASK 7 -->
+<section>
+<h3>TASK 7: Count characters</h3>
+<textarea id="t7" oninput="task7()"></textarea>
+<p id="count7"></p>
+</section>
+
+<!-- TASK 8 -->
+<section>
+<h3>TASK 8: Print form values</h3>
+<form onsubmit="task8(event)">
+<input id="name">
+<input id="email">
+<button>Submit</button>
+</form>
+</section>
+
+<!-- TASK 9 -->
+<section>
+<h3>TASK 9: Change background with checkbox</h3>
+<input type="checkbox" onchange="task9(this)"> Change BG
+</section>
+
+<!-- TASK 10 -->
+<section>
+<h3>TASK 10: Change text alignment</h3>
+<p id="t10">Align me</p>
+<button onclick="task10()">Center</button>
+</section>
+
+<!-- TASK 11 -->
+<section>
+<h3>TASK 11: Ordered list</h3>
+<ol><li>One</li><li>Two</li></ol>
+</section>
+
+<!-- TASK 12 -->
+<section>
+<h3>TASK 12: Input length</h3>
+<input id="t12">
+<button onclick="task12()">Show</button>
+<p id="out12"></p>
+</section>
+
+<!-- TASK 13 -->
+<section>
+<h3>TASK 13: Empty password check</h3>
+<input type="password" id="pwd" onblur="task13()">
+<p id="msg13"></p>
+</section>
+
+<!-- TASK 14 -->
+<section>
+<h3>TASK 14: Enable disabled input</h3>
+<input id="t14" disabled>
+<button onclick="task14()">Enable</button>
+</section>
+
+<!-- TASK 15 -->
+<section>
+<h3>TASK 15: Change font size</h3>
+<p class="multi">Text 1</p>
+<p class="multi">Text 2</p>
+<button onclick="task15()">Increase</button>
+</section>
+
+<!-- TASK 16 -->
+<section>
+<h3>TASK 16: Today’s date</h3>
+<p id="date"></p>
+</section>
+
+<!-- TASK 17 -->
+<section>
+<h3>TASK 17: Toggle div background</h3>
+<div id="t17" class="box"></div>
+<button onclick="task17()">Toggle</button>
+</section>
+
+<!-- TASK 18 -->
+<section>
+<h3>TASK 18: Show input value</h3>
+<input id="t18" oninput="task18()">
+<p id="out18"></p>
+</section>
+
+<!-- TASK 19 -->
+<section>
+<h3>TASK 19: Table with border</h3>
+<table><tr><td>A</td><td>B</td></tr></table>
+</section>
+
+<!-- TASK 20 -->
+<section>
+<h3>TASK 20: Mouse leave message</h3>
+<div class="box" onmouseleave="task20()"></div>
+</section>
+
+<!-- TASK 21 -->
+<section>
+<h3>TASK 21: Alert before submit</h3>
+<button onclick="alert('Form submitted')">Submit</button>
+</section>
+
+<!-- TASK 22 -->
+<section>
+<h3>TASK 22: Underline text</h3>
+<p id="t22">Underline me</p>
+<button onclick="task22()">Underline</button>
+</section>
+
+<!-- TASK 23 -->
+<section>
+<h3>TASK 23: Word count</h3>
+<textarea id="t23" oninput="task23()"></textarea>
+<p id="out23"></p>
+</section>
+
+<!-- TASK 24 -->
+<section>
+<h3>TASK 24: Hide all paragraphs</h3>
+<button onclick="task24()">Hide</button>
+</section>
+
+<!-- TASK 25 -->
+<section>
+<h3>TASK 25: Key press message</h3>
+<input onkeydown="task25()">
+</section>
+
+<!-- TASK 26 -->
+<section>
+<h3>TASK 26: Minimum length validation</h3>
+<input id="t26">
+<button onclick="task26()">Check</button>
+</section>
+
+<!-- TASK 27 -->
+<section>
+<h3>TASK 27: Reset inputs</h3>
+<button onclick="task27()">Reset</button>
+</section>
+
+<!-- TASK 28 -->
+<section>
+<h3>TASK 28: Style all buttons</h3>
+<button onclick="task28()">Style</button>
+</section>
+
+<!-- TASK 29 -->
+<section>
+<h3>TASK 29: Dropdown value</h3>
+<select onchange="task29(this)">
+<option>Apple</option><option>Banana</option>
+</select>
+<p id="out29"></p>
+</section>
+
+<!-- TASK 30 -->
+<section>
+<h3>TASK 30: Right click message</h3>
+</section>
+
+<!-- TASK 31 -->
+<section>
+<h3>TASK 31: localStorage age</h3>
+<input id="age">
+<button onclick="task31()">Save</button>
+<p id="out31"></p>
+</section>
+
+<!-- TASK 32 -->
+<section>
+<h3>TASK 32: Only letters</h3>
+<input oninput="task32(this)">
+</section>
+
+<!-- TASK 33 -->
+<section>
+<h3>TASK 33: Toggle image</h3>
+<img id="img" src="img1.jpg" width="100">
+<button onclick="task33()">Toggle</button>
+</section>
+
+<!-- TASK 34 -->
+<section>
+<h3>TASK 34: Active navigation</h3>
+<nav>
+<a onclick="task34(this)">Home</a>
+<a onclick="task34(this)">About</a>
+</nav>
+</section>
+
+<!-- TASK 35 -->
+<section>
+<h3>TASK 35: Max characters</h3>
+<textarea maxlength="20"></textarea>
+</section>
+
+<!-- TASK 36 -->
+<section>
+<h3>TASK 36: Sum of numbers</h3>
+<input id="n1"><input id="n2">
+<button onclick="task36()">Add</button>
+<p id="out36"></p>
+</section>
+
+<!-- TASK 37 -->
+<section>
+<h3>TASK 37: Change font family</h3>
+<button onclick="task37()">Change</button>
+</section>
+
+<!-- TASK 38 -->
+<section>
+<h3>TASK 38: Email empty check</h3>
+<input id="mail">
+<button onclick="task38()">Check</button>
+</section>
+
+<!-- TASK 39 -->
+<section>
+<h3>TASK 39: Scroll to top</h3>
+<button onclick="task39()">Top</button>
+</section>
+
+<!-- TASK 40 -->
+<section>
+<h3>TASK 40: Live clock</h3>
+<p id="time"></p>
+</section>
+
+<!-- TASK 41 -->
+<section>
+<h3>TASK 41: Prevent empty submit</h3>
+<form onsubmit="return task41()">
+<input id="f1"><input id="f2">
+<button>Submit</button>
+</form>
+<p id="success"></p>
+</section>
+
+<!-- TASK 42 -->
+<section>
+<h3>TASK 42: Hide/show table</h3>
+<button onclick="task42()">Toggle</button>
+</section>
+
+<!-- TASK 43 -->
+<section>
+<h3>TASK 43: Window resize message</h3>
+</section>
+
+<!-- TASK 44 -->
+<section>
+<h3>TASK 44: Convert to lowercase</h3>
+<input oninput="this.value=this.value.toLowerCase()">
+</section>
+
+<!-- TASK 45 -->
+<section>
+<h3>TASK 45: Change div height</h3>
+<div id="t45" class="box"></div>
+<button onclick="task45()">Change</button>
+</section>
+
+<!-- TASK 46 -->
+<section>
+<h3>TASK 46: Count input fields</h3>
+<p id="out46"></p>
+</section>
+
+<!-- TASK 47 -->
+<section>
+<h3>TASK 47: Text selection message</h3>
+</section>
+
+<!-- TASK 48 -->
+<section>
+<h3>TASK 48: Flexbox layout</h3>
+<div class="flex"><div class="box"></div><div class="box"></div></div>
+</section>
+
+<!-- TASK 49 -->
+<section>
+<h3>TASK 49: Success message</h3>
+</section>
+
+<!-- TASK 50 -->
+<section>
+<h3>TASK 50: Change favicon</h3>
+<button onclick="task50()">Change Favicon</button>
+</section>
+
+<script>
+document.oncontextmenu=()=>false;
+window.onresize=()=>alert("Window resized");
+document.onselectstart=()=>alert("Text selected");
+
+function task1(){welcome.innerText="Welcome to the page";}
+function task2(){t2.style.color="red";}
+function task3(){t3.value="";}
+function task4(){year.innerText=new Date().getFullYear();}
+function task5(){hideMe.style.display="none";}
+function task6(){t6.style.width="200px";}
+function task7(){count7.innerText=t7.value.length;}
+function task8(e){e.preventDefault();console.log(name.value,email.value);}
+function task9(c){document.body.style.background=c.checked?"lightyellow":"white";}
+function task10(){t10.style.textAlign="center";}
+function task12(){out12.innerText=t12.value.length;}
+function task13(){msg13.innerText=pwd.value==""?"Password empty":"";}
+function task14(){t14.disabled=false;}
+function task15(){document.querySelectorAll(".multi").forEach(e=>e.style.fontSize="20px");}
+function task16(){date.innerText=new Date().toLocaleDateString("en-GB");}
+function task17(){t17.style.background=t17.style.background=="pink"?"lightblue":"pink";}
+function task18(){out18.innerText=t18.value;}
+function task20(){alert("Mouse left");}
+function task22(){t22.style.textDecoration="underline";}
+function task23(){out23.innerText=t23.value.trim().split(/\s+/).length;}
+function task24(){document.querySelectorAll("p").forEach(p=>p.style.display="none");}
+function task25(){console.log("Key pressed");}
+function task26(){alert(t26.value.length>=5?"Valid":"Invalid");}
+function task27(){document.querySelectorAll("input").forEach(i=>i.value="");}
+function task28(){document.querySelectorAll("button").forEach(b=>b.style.background="lightgreen");}
+function task29(s){out29.innerText=s.value;}
+function task31(){localStorage.setItem("age",age.value); out31.innerText=age.value;}
+function task31Load(){out31.innerText=localStorage.getItem("age")||"";}
+function task32(i){i.value=i.value.replace(/[^a-zA-Z]/g,"");}
+function task33(){img.src=img.src.includes("img1")?"img2.jpg":"img1.jpg";}
+function task34(el){document.querySelectorAll("nav a").forEach(a=>a.classList.remove("active")); el.classList.add("active");}
+function task36(){out36.innerText=+n1.value + +n2.value;}
+function task37(){document.body.style.fontFamily="Courier New";}
+function task38(){alert(mail.value==""?"Email empty":"OK");}
+function task39(){window.scrollTo(0,0);}
+function task40(){setInterval(()=>time.innerText=new Date().toLocaleTimeString(),1000);}
+function task41(){if(f1.value==""||f2.value==""){alert("Fill all"); return false;} success.innerText="Success"; return false;}
+function task42(){document.querySelector("table").style.display=document.querySelector("table").style.display=="none"?"table":"none";}
+function task45(){t45.style.height="100px";}
+function task46(){out46.innerText=document.querySelectorAll("input").length;}
+//function task50(){favicon.href=favicon.href.includes("icon1")?"Ellipse 80.ico":"bottomlogo.ico";}
+
+let favToggle = false; // Tracks which icon is active
+
+function task50() {
+    const favicon = document.getElementById("favicon");
+
+    // Use %20 for space in file name
+    const newHref = favToggle ? "Ellipse%2080.ico" : "bottomlogo.ico";
+
+    favicon.href = newHref;
+
+    favToggle = !favToggle; // toggle for next click
+}
+</script>
+
+</body>
+</html>
